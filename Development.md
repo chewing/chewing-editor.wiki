@@ -12,7 +12,7 @@
 
 ## Install from souce
 ```
-$ git clone&nbsp;https://github.com/chewing/chewing-editor.git
+$ git clone https://github.com/chewing/chewing-editor.git
 $ cd chewing-editor
 $ cmake .
 $ make
