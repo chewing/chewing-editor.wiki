@@ -1,5 +1,3 @@
-![chewing editor windows](http://imgur.com/a/J7zpS)
-
 ## Add Phrase
 1. click "Add" button 
 2. type in phrase in **Phrase** field
