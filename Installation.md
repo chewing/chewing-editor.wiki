@@ -11,3 +11,21 @@
         * `# add-apt-repository ppa:chewing/chewing`
         * `# apt-get update`
         * `# apt-get install chewing-editor`
+
+## Error Solution
+### `lrelease` No such file or directory
+```
+$ make
+...
+[ 45%] Built target prepare_lrelease
+[ 46%] Generating ts/chewing-editor_en_US.qm
+qtchooser: could not exec '/usr/lib/x86_64-linux-gnu/qt5/bin/lrelease': No such file or directory
+CMakeFiles/lrelease.dir/build.make:61: recipe for target 'ts/chewing-editor_en_US.qm' failed
+qtchooser: could not exec '/usr/lib/x86_64-linux-gnu/qt5/bin/lrelease': No such file or directory
+make[2]: *** [ts/chewing-editor_en_US.qm] Error 1
+CMakeFiles/Makefile2:306: recipe for target 'CMakeFiles/lrelease.dir/all' failed
+make[1]: *** [CMakeFiles/lrelease.dir/all] Error 2
+Makefile:160: recipe for target 'all' failed
+make: *** [all] Error 2
+```
+> solution: `$ sudo apt-get install qttools5-dev-tools`
