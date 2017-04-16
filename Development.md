@@ -8,7 +8,8 @@
 
 ## Install Requirements
 * Ubuntu
-    * `sudo apt-get install libchewing3-dev libqt5webkit5-dev cmake qttools5-dev-tools`
+    * `sudo add-apt-repository ppa:chewing/chewing && sudo apt-get update` (if you don't have chewing ppa yet)
+    * `sudo apt-get install cmake help2man qt5-default qttools5-dev-tools libchewing3-dev`
 
 ## Install from souce
 ```
